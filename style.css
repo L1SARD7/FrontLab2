@@ -1,0 +1,112 @@
+body {
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.mytable {
+    border-collapse: collapse;
+    width: 100%;
+    max-width: 900px;
+    margin-bottom: 50px;
+}
+
+.mytable td {
+    border: 2px solid #333;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    height: 40px;
+}
+
+.row-one td {
+    background-color: #768f8f;
+    color: white;
+    transition: 0.3s;
+}
+
+.row-two td, 
+.variant-cell {
+    background-color: #f5f576;
+    color: black;
+    transition: 0.3s;
+}
+
+.mytable tr:not(.row-one):not(.row-two) td {
+    background-color: #fff;
+    color: #333;
+}
+
+.row-one:hover td {
+    background-color: #f5f576;
+    color: black;
+}
+
+.row-two:hover td,
+.row-two:hover .variant-cell {
+    background-color: #768f8f;
+    color: white;
+}
+
+.container {
+    display: flex;
+    gap: 80px;
+    flex-wrap: wrap;
+    justify-content: start;
+}
+
+.block {
+    text-align: center;
+}
+
+.phone {
+    width: 160px;
+    height: 280px;
+    background-color: #dceec4;
+    border: 2px solid #000;
+    border-radius: 25px;
+    margin: 0 auto;
+    position: relative; 
+}
+
+.screen {
+    width: 130px;
+    height: 110px;
+    background-color: #fff;
+    border: 2px solid #000;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 36px;
+    font-family: sans-serif;
+    color: #000;
+}
+
+.btn {
+    width: 30px;
+    height: 30px;
+    background-color: #3b3646;
+    border: 2px solid #000;
+    border-radius: 50%;
+}
+
+.pos-mode .screen-pos {
+    position: absolute;
+    top: 20px;
+    left: 13px;
+}
+
+.pos-mode .btn-pos {
+    position: absolute;
+}
+
+.trans-mode .screen-trans {
+    position: absolute;
+    top: 0; left: 0;
+    transform: translate(13px, 20px);
+}
+
+.trans-mode .btn-trans {
+    position: absolute;
+    top: 0; left: 0;
+}
